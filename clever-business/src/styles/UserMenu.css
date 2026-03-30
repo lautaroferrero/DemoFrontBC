@@ -1,0 +1,66 @@
+.user-menu__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 199;
+}
+
+.user-menu {
+  position: absolute;
+  right: 0; top: 44px;
+  z-index: 200;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  min-width: 250px;
+  overflow: hidden;
+}
+
+.user-menu__caret {
+  position: absolute;
+  top: -8px; right: 14px;
+  width: 0; height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #fff;
+  filter: drop-shadow(0 -2px 2px rgba(0, 0, 0, 0.06));
+}
+
+.user-menu__header {
+  padding: 18px 16px 14px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-menu__avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.user-menu__name  { font-weight: 700; font-size: 14px; color: var(--text); }
+.user-menu__meta  { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+.user-menu__divider {
+  height: 1px;
+  background: #EEEEEE;
+  margin: 0 16px;
+}
+
+.user-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 18px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+}
+.user-menu__item:hover { background: #F5F5F5; }

@@ -1,0 +1,128 @@
+.modal-estado__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 499;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.modal-estado {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 500;
+  width: 420px;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-estado__header {
+  padding: 20px 22px 16px;
+  border-bottom: 1px solid #EEE;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-estado__title {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.modal-estado__body {
+  padding: 20px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-estado__subtitle {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.modal-estado__field {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+}
+.modal-estado__field--readonly { background: #FAFAFA; }
+
+.modal-estado__field-label {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 3px;
+}
+
+.modal-estado__field-value {
+  font-size: 14px;
+  color: #333;
+}
+
+.modal-estado__field-chevron {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.modal-estado__select {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+  width: 100%;
+  cursor: pointer;
+  appearance: none;
+  padding-right: 20px;
+}
+
+.modal-estado__textarea-wrap {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+}
+
+.modal-estado__textarea-label {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.modal-estado__textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 13.5px;
+  color: #333;
+  background: transparent;
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+.modal-estado__footer { padding: 0 22px 22px; }
+
+.modal-estado__save-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--teal);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.modal-estado__save-btn:hover { background: var(--teal-dark); }
+
+@media (max-width: 767px) {
+  .modal-estado { width: 92vw; }
+}

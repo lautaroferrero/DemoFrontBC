@@ -1,0 +1,59 @@
+.modal-confirmar__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 599;
+}
+
+.modal-confirmar {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 600;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  padding: 24px 28px;
+  width: 320px;
+  text-align: center;
+}
+
+.modal-confirmar__icon { margin-bottom: 12px; }
+
+.modal-confirmar__title {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.modal-confirmar__desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 22px;
+  line-height: 1.5;
+}
+
+.modal-confirmar__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-confirmar__btn {
+  flex: 1;
+  padding: 9px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  cursor: pointer;
+}
+.modal-confirmar__btn--cancel {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: #333;
+  font-weight: 500;
+}
+.modal-confirmar__btn--confirm {
+  border: none;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+}

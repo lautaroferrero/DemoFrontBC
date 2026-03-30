@@ -1,0 +1,36 @@
+.tab-docs__th {
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--teal);
+  white-space: nowrap;
+}
+
+.tab-docs__td {
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: #333;
+  border-bottom: 1px solid #F0F0F0;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.tab-docs__td--dim    { color: var(--text-muted); }
+.tab-docs__td--center { text-align: center; width: 44px; }
+
+.tab-docs__tr:nth-child(odd)  { background: #FAFAFA; }
+.tab-docs__tr:nth-child(even) { background: #fff; }
+.tab-docs__tr:hover           { background: var(--bg-hover); }
+
+.tab-docs__action-btn {
+  width: 28px; height: 28px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.tab-docs__action-btn:hover { background: #F5F5F5; }
